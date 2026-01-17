@@ -1,0 +1,96 @@
+/* Navigation - Button-style menus with page theme */
+.nav-bar {
+  background: linear-gradient(180deg, #fef9f3 0%, #ffffff 50%, #f0f9ff 100%);
+  padding: 1rem;
+  border-bottom: 4px solid;
+  border-image: linear-gradient(90deg, #ff6b6b 0%, #ff8e53 25%, #00d4ff 50%, #1ddc64 75%, #ffa500 100%) 1;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand-title {
+  background: linear-gradient(90deg, #ff6b6b 0%, #ff8e53 25%, #ffa500 50%, #00d4ff 75%, #1ddc64 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.08) 0%, rgba(0, 212, 255, 0.08) 100%);
+  border: 1px solid transparent;
+  white-space: nowrap;
+
+  &:hover {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.15) 0%, rgba(0, 212, 255, 0.15) 100%);
+    color: #00d4ff;
+    border-color: #ff6b6b;
+  }
+
+  &.active {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+  }
+}
+
+main {
+  flex: 1;
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+footer {
+  background-color: var(--md-sys-color-surface);
+  border-top: 1px solid var(--md-sys-color-outline);
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--md-sys-color-on-surface);
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .nav-buttons {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .nav-btn {
+    flex: 1;
+    min-width: 80px;
+  }
+
+  main {
+    padding: 1rem 0.5rem;
+  }
+}

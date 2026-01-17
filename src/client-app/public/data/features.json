@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Standalone Components",
+    "description": "Modern Angular architecture with standalone components for better tree-shaking and performance.",
+    "example": "import { Component } from '@angular/core';",
+    "resourceUrl": "https://angular.dev/guide/standalone-components",
+    "resourceLabel": "Learn More",
+    "icon": "component"
+  },
+  {
+    "id": 2,
+    "title": "Signals",
+    "description": "Reactive programming with Angular Signals for better change detection and performance.",
+    "example": "const count = signal(0);",
+    "resourceUrl": "https://angular.dev/guide/signals",
+    "resourceLabel": "Documentation",
+    "icon": "signal"
+  },
+  {
+    "id": 3,
+    "title": "Control Flow",
+    "description": "New template syntax with @if, @for, and @switch for better performance and readability.",
+    "example": "@if (condition) { <div>Content</div> }",
+    "resourceUrl": "https://angular.dev/guide/templates/control-flow",
+    "resourceLabel": "Guide",
+    "icon": "control_flow"
+  }
+]

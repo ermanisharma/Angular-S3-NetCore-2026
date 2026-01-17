@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Standalone Components, Directives & Pipes",
+    "description": "Remove mandatory NgModule boilerplate. Declare with `standalone: true` and import directly where needed.",
+    "example": "@Component({ standalone: true, imports: [CommonModule], ... })",
+    "resourceUrl": "https://angular.io/guide/standalone-components",
+    "resourceLabel": "Standalone components guide",
+    "icon": "📦"
+  },
+  {
+    "id": 2,
+    "title": "Signals & Reactivity",
+    "description": "First-class reactive primitives for local component state and derived computations. Simpler than RxJS for component logic.",
+    "example": "const count = signal(0); const doubled = computed(() => count() * 2);",
+    "resourceUrl": "https://angular.io/guide/signals",
+    "resourceLabel": "Signals guide",
+    "icon": "⚡"
+  },
+  {
+    "id": 3,
+    "title": "Compiler Optimizations",
+    "description": "Smaller generated code, faster incremental rebuilds, and more efficient tree-shaking.",
+    "example": "ng build --configuration=production",
+    "resourceUrl": "https://angular.io/guide/angular-compiler",
+    "resourceLabel": "Angular compiler docs",
+    "icon": "🚀"
+  },
+  {
+    "id": 4,
+    "title": "Build Tooling (CLI, esbuild, caching)",
+    "description": "Reduced CI times and local rebuild latency through better caching and esbuild integration.",
+    "example": "ng build --configuration=production",
+    "resourceUrl": "https://angular.io/cli",
+    "resourceLabel": "CLI configuration",
+    "icon": "🔨"
+  },
+  {
+    "id": 5,
+    "title": "Zone-less Improvements",
+    "description": "Opt out of Zone.js for better performance and more control over change detection.",
+    "example": "Remove zone.js import from polyfills.ts and use signals or ApplicationRef.tick()",
+    "resourceUrl": "https://angular.io/guide/zone",
+    "resourceLabel": "Zone-less migration notes",
+    "icon": "🎯"
+  },
+  {
+    "id": 6,
+    "title": "SSR & Hydration (Angular Universal)",
+    "description": "Server-side rendering with partial hydration reduces time to interactive.",
+    "example": "ng add @nguniversal/express-engine",
+    "resourceUrl": "https://angular.io/guide/universal",
+    "resourceLabel": "Angular Universal guide",
+    "icon": "🌐"
+  },
+  {
+    "id": 7,
+    "title": "Router Enhancements",
+    "description": "Simpler route configuration, enhanced lazy-loading and preloading strategies.",
+    "example": "loadComponent: () => import(\"./feature.component\").then(m => m.FeatureComponent)",
+    "resourceUrl": "https://angular.io/guide/router",
+    "resourceLabel": "Router guide",
+    "icon": "🗺️"
+  },
+  {
+    "id": 8,
+    "title": "Typed Reactive Forms",
+    "description": "Stronger typing for reactive forms catches errors at compile time.",
+    "example": "new FormGroup<{ name: FormControl<string> }>({ name: new FormControl(\"\") })",
+    "resourceUrl": "https://angular.io/guide/reactive-forms",
+    "resourceLabel": "Reactive forms guide",
+    "icon": "📋"
+  },
+  {
+    "id": 9,
+    "title": "Diagnostics & DX",
+    "description": "Better compiler diagnostics, clearer error messages, and richer CLI help.",
+    "example": "npx @angular/cli@latest update",
+    "resourceUrl": "https://update.angular.io/",
+    "resourceLabel": "ng update docs",
+    "icon": "🔍"
+  },
+  {
+    "id": 10,
+    "title": "Testing Improvements",
+    "description": "Faster test startup, improved harnesses and better isolation patterns.",
+    "example": "TestBed.configureTestingModule({ imports: [AppComponent] }).compileComponents()",
+    "resourceUrl": "https://angular.io/guide/testing",
+    "resourceLabel": "Testing guide",
+    "icon": "✅"
+  },
+  {
+    "id": 11,
+    "title": "Styling & CSS (@use instead of @import)",
+    "description": "Move to @use Sass modules for better scoping and CSS module workflows.",
+    "example": "@use \"@material/web/tokens\" as tokens;",
+    "resourceUrl": "https://sass-lang.com/d/import",
+    "resourceLabel": "Sass migration docs",
+    "icon": "🎨"
+  },
+  {
+    "id": 12,
+    "title": "Angular CLI & Material Ecosystem",
+    "description": "New CLI ergonomics, generators and Angular Material updates.",
+    "example": "ng generate component myComponent",
+    "resourceUrl": "https://angular.io/cli",
+    "resourceLabel": "Angular CLI",
+    "icon": "⚙️"
+  }
+]

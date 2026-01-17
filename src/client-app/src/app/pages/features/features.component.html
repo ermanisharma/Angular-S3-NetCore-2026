@@ -1,0 +1,71 @@
+<header class="features-header">
+    <div class="header-content">
+        <h1>Angular 21 Features</h1>
+        <p>Discover the powerful features and improvements in Angular 21 for modern web development</p>
+    </div>
+</header>
+
+<main class="features-container">
+    <div class="features-grid">
+        <article *ngFor="let feature of features" class="feature-card">
+            <div class="feature-icon">{{ feature.icon }}</div>
+            <h2>{{ feature.title }}</h2>
+            <p class="description">{{ feature.description }}</p>
+
+            <div class="example-section">
+                <h3>Example</h3>
+                <code>{{ feature.example }}</code>
+            </div>
+
+            <a [href]="feature.resourceUrl" target="_blank" rel="noopener noreferrer" class="resource-link">
+                📖 {{ feature.resourceLabel }}
+            </a>
+        </article>
+    </div>
+
+    <section class="implementation-guide">
+        <div class="guide-container">
+            <h2>Implementation Plan</h2>
+            <p>We'll implement these features step-by-step with live examples and explanations:</p>
+
+            <ol class="implementation-steps">
+                <li><strong>Signals Demo</strong> — Add reactive signals to HomeComponent</li>
+                <li><strong>Typed Reactive Forms</strong> — Create a typed form with validation</li>
+                <li><strong>Router Improvements</strong> — Add lazy-loading and preloading strategies</li>
+                <li><strong>Testing</strong> — Write tests using the testing harness</li>
+                <li><strong>Styling</strong> — Update SCSS to use @use instead of @import</li>
+                <li><strong>SSR Setup</strong> — Configure Angular Universal for server rendering</li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="learning-resources">
+        <div class="resources-container">
+            <h2>Learning Resources</h2>
+            <div class="resource-cards">
+                <div class="resource-card">
+                    <h3>Official Documentation</h3>
+                    <ul>
+                        <li><a href="https://angular.io" target="_blank" rel="noopener noreferrer">Angular.io — Official
+                                Docs</a></li>
+                        <li><a href="https://blog.angular.io" target="_blank" rel="noopener noreferrer">Angular Blog —
+                                Latest Updates</a></li>
+                        <li><a href="https://update.angular.io" target="_blank" rel="noopener noreferrer">Angular Update
+                                Guide</a></li>
+                    </ul>
+                </div>
+                <div class="resource-card">
+                    <h3>Learning Paths</h3>
+                    <ul>
+                        <li><a href="https://angular.io/guide/standalone-components" target="_blank"
+                                rel="noopener noreferrer">Standalone Components</a></li>
+                        <li><a href="https://angular.io/guide/signals" target="_blank" rel="noopener noreferrer">Signals
+                                & Reactivity</a></li>
+                        <li><a href="https://angular.io/guide/router" target="_blank" rel="noopener noreferrer">Advanced
+                                Routing</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

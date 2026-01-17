@@ -1,0 +1,18 @@
+<nav class="nav-bar">
+  <div class="nav-container">
+    <h2 class="brand-title">Angular 2026</h2>
+    <div class="nav-buttons">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" class="nav-btn">Home</a>
+      <a routerLink="/features" routerLinkActive="active" class="nav-btn">Features</a>
+      <a routerLink="/about" routerLinkActive="active" class="nav-btn">About</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<footer>
+  <p>&copy; 2026 Angular 2026. Built with Angular 20 & Material Design 3.</p>
+</footer>

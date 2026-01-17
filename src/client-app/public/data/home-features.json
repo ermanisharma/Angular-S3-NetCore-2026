@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Modern Angular Architecture",
+    "description": "Built with Angular 20+ and standalone components for better performance and maintainability."
+  },
+  {
+    "title": "Material Design 3",
+    "description": "Expressive Material Web Theme with modern color palette and responsive design."
+  },
+  {
+    "title": "TypeScript 5",
+    "description": "Strict type checking and modern language features for robust development."
+  }
+]

@@ -1,0 +1,47 @@
+<div class="container">
+  <h1>About Angular 2026</h1>
+  <div class="card about-card">
+    <h2>Project Information</h2>
+    <div class="info-grid">
+      <div class="info-item">
+        <h3>Version</h3>
+        <p>{{ projectInfo.version }}</p>
+      </div>
+      <div class="info-item">
+        <h3>Angular</h3>
+        <p>{{ projectInfo.angular }}</p>
+      </div>
+      <div class="info-item">
+        <h3>TypeScript</h3>
+        <p>{{ projectInfo.typescript }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card features-card">
+    <h2>Built With</h2>
+    <ul class="feature-list">
+      <li *ngFor="let feature of projectInfo.features">
+        {{ feature }}
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Quick Commands</h2>
+    <div class="commands">
+      <div class="command-item">
+        <code>npm start</code>
+        <p>Start development server</p>
+      </div>
+      <div class="command-item">
+        <code>npm build</code>
+        <p>Build for production</p>
+      </div>
+      <div class="command-item">
+        <code>npm test</code>
+        <p>Run Karma & Jasmine tests</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,101 @@
+.about-card {
+  margin-bottom: 2rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.info-item {
+  text-align: center;
+
+  h3 {
+    color: var(--md-sys-color-primary);
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  p {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin: 0;
+  }
+}
+
+.features-card {
+  margin-bottom: 2rem;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+
+  li {
+    padding: 0.75rem 0;
+    padding-left: 2rem;
+    position: relative;
+    font-size: 1.05rem;
+    line-height: 1.6;
+
+    &::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--md-sys-color-primary);
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+  }
+}
+
+.commands {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.command-item {
+  background-color: rgba(103, 80, 164, 0.05);
+  border-left: 4px solid var(--md-sys-color-primary);
+  padding: 1rem;
+  border-radius: 4px;
+
+  code {
+    display: block;
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-weight: 500;
+    color: var(--md-sys-color-primary);
+    margin-bottom: 0.5rem;
+    word-break: break-word;
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .info-grid {
+    gap: 1rem;
+  }
+
+  .commands {
+    gap: 1rem;
+  }
+
+  .command-item {
+    padding: 0.75rem;
+  }
+}

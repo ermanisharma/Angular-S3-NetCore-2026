@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Responsive Design",
+    "description": "Mobile-first responsive UI with SCSS"
+  },
+  {
+    "title": "Material Design 3",
+    "description": "Modern Material Design Web Theme"
+  },
+  {
+    "title": "Angular Routing",
+    "description": "Client-side routing with Angular Router"
+  },
+  {
+    "title": "Testing Ready",
+    "description": "Karma & Jasmine pre-configured"
+  }
+]

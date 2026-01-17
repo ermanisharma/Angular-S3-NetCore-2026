@@ -1,0 +1,94 @@
+<header class="home-header">
+    <div class="header-content">
+        <h1>Welcome to Angular 2026</h1>
+        <p>A modern Angular application with Material Design 3, standalone components, and reactive patterns</p>
+    </div>
+</header>
+
+<main class="home-container">
+    <section class="highlights-grid">
+        <article class="highlight-card" *ngFor="let feature of features">
+            <div class="card-badge">✨</div>
+            <h2>{{ feature.title }}</h2>
+            <p class="description">{{ feature.description }}</p>
+            <div class="card-footer">
+                <a routerLink="/features" class="learn-more">Learn More →</a>
+            </div>
+        </article>
+    </section>
+
+    <section class="getting-started">
+        <div class="getting-started-container">
+            <h2>Getting Started</h2>
+            <p>This project includes everything you need for modern Angular development:</p>
+
+            <div class="features-list">
+                <div class="feature-item">
+                    <span class="feature-number">1</span>
+                    <div class="feature-content">
+                        <h3>Standalone Components</h3>
+                        <p>No NgModule wrappers needed. Cleaner, more modern Angular architecture.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-number">2</span>
+                    <div class="feature-content">
+                        <h3>Material Design 3</h3>
+                        <p>Expressive Web Theme with vibrant gradients and modern color palette.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-number">3</span>
+                    <div class="feature-content">
+                        <h3>Advanced Routing</h3>
+                        <p>Explore our <a routerLink="/features">Features page</a> and <a routerLink="/about">About page</a> with modern routing strategies.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-number">4</span>
+                    <div class="feature-content">
+                        <h3>Testing Ready</h3>
+                        <p>Karma & Jasmine pre-configured. Run <code>npm test</code> to execute your test suite.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-number">5</span>
+                    <div class="feature-content">
+                        <h3>SCSS Styling</h3>
+                        <p>Advanced CSS with variables, mixins, and responsive design patterns.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-number">6</span>
+                    <div class="feature-content">
+                        <h3>Responsive Layout</h3>
+                        <p>Optimized for all screen sizes with mobile-first design approach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="quick-links">
+        <div class="quick-links-container">
+            <h2>Explore More</h2>
+            <div class="links-grid">
+                <div class="link-card">
+                    <h3>📚 Angular 21 Features</h3>
+                    <p>Discover what's new in Angular 21 with live examples and detailed explanations.</p>
+                    <a routerLink="/features" class="card-link">View Features</a>
+                </div>
+                <div class="link-card">
+                    <h3>ℹ️ About This Project</h3>
+                    <p>Learn more about the technology stack, project structure, and development practices.</p>
+                    <a routerLink="/about" class="card-link">About Page</a>
+                </div>
+                <div class="link-card">
+                    <h3>🚀 Get Started Now</h3>
+                    <p>Run your first Angular app with our simple commands and explore the codebase.</p>
+                    <a href="https://angular.io/guide/setup-local" target="_blank" rel="noopener noreferrer" class="card-link">Angular Docs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
